@@ -1,0 +1,18 @@
+# Resultados y evidencias generadas durante auditorías
+recon_*/
+*.log
+*.tsv
+
+# Temporales y archivos del sistema
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Entornos locales / dependencias si agregas herramientas auxiliares
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
